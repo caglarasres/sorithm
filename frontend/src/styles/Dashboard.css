@@ -1,0 +1,138 @@
+.dashboard {
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, #1b151e, #280b1a);
+  min-height: calc(100vh - 70px);
+  color: #e7e1ea;
+}
+
+.dashboard-header {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #511535 0%, #372b3b 100%);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(201, 54, 132, 0.2);
+}
+
+.dashboard-welcome h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #eaaece;
+  background: linear-gradient(135deg, #eaaece, #c93684);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dashboard-welcome p {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #c4a0c8;
+  margin: 0;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-preferences,
+.btn-logout {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-preferences {
+  background: linear-gradient(135deg, #c93684, #511535);
+  color: white;
+  box-shadow: 0 4px 15px rgba(201, 54, 132, 0.3);
+}
+
+.btn-preferences:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(201, 54, 132, 0.4);
+}
+
+.btn-logout {
+  background: rgba(255, 255, 255, 0.1);
+  color: #e7e1ea;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-logout:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.dashboard-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-section {
+  background: rgba(81, 21, 53, 0.5);
+  border: 1px solid rgba(201, 54, 132, 0.3);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  backdrop-filter: blur(10px);
+}
+
+.dashboard-section h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  color: #eaaece;
+}
+
+.coming-soon {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #886b94;
+  margin: 0;
+  padding: 40px 20px;
+  text-align: center;
+  background: rgba(40, 11, 26, 0.5);
+  border-radius: 8px;
+  border: 1px dashed rgba(201, 54, 132, 0.3);
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 24px;
+  }
+
+  .dashboard-actions {
+    width: 100%;
+  }
+
+  .btn-preferences,
+  .btn-logout {
+    flex: 1;
+  }
+
+  .dashboard-section {
+    padding: 20px;
+  }
+
+  .dashboard-section h2 {
+    font-size: 20px;
+  }
+}

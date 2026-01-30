@@ -1,0 +1,127 @@
+/* SearchBar - Elegant Dark Theme */
+
+.search-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: #111114;
+  border-radius: 8px;
+}
+
+.search-type-selector {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.search-type-selector .type-btn {
+  padding: 8px 16px;
+  border: none;
+  background: #1b151e;
+  color: #6d5676;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-type-selector .type-btn:hover {
+  background: #280b1a;
+  color: #b8a6bf;
+}
+
+.search-type-selector .type-btn.active {
+  background: #79204f;
+  color: #fff;
+}
+
+.search-input-container {
+  display: flex;
+  gap: 10px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #e7e1ea;
+  background: #1b151e;
+  transition: background 0.2s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  background: #211820;
+}
+
+.search-input::placeholder {
+  color: #6d5676;
+}
+
+.search-button {
+  padding: 14px 24px;
+  background: #79204f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  min-width: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-button:hover:not(:disabled) {
+  background: #a12b6a;
+}
+
+.search-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.search-icon {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.search-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid #fff;
+  border-radius: 50%;
+  animation: searchSpin 0.6s linear infinite;
+}
+
+@keyframes searchSpin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .search-bar {
+    padding: 16px;
+  }
+  
+  .search-type-selector .type-btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+  
+  .search-input-container {
+    flex-direction: column;
+  }
+  
+  .search-button {
+    width: 100%;
+  }
+}
